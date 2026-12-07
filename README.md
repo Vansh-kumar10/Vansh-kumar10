@@ -19,11 +19,11 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 B.Tech Computer Science Engineering Student
-- 💻 Interested in Python Programming & Web Development
-- 🌱 Currently Learning Data Structures and Algorithms
-- 🚀 Building projects and improving my coding skills
-- 🎯 Working towards becoming a Software Engineer
+-  B.Tech Computer Science Engineering Student
+-  Interested in Python Programming & Web Development
+-  Currently Learning Data Structures and Algorithms
+-  Building projects and improving my coding skills
+-  Working towards becoming a Software Engineer
 
 ## 🛠️ Languages & Tools
 
@@ -33,10 +33,10 @@
 
 ## 📂 My Projects
 
-- 🌐 Personal Portfolio Website
-- 🎮 Stone Paper Scissors Game (Python)
-- 🖼️ Responsive Image Gallery
-- 🍔 Online Food Ordering System
+- Personal Portfolio Website
+-  Stone Paper Scissors Game (Python)
+-  Responsive Image Gallery
+-  Online Food Ordering System
 
 <p align="center">
   <b>✨ Keep Learning | Keep Building | Keep Growing ✨</b>
