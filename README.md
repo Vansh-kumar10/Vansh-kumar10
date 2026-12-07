@@ -38,20 +38,6 @@
 - 🖼️ Responsive Image Gallery
 - 🍔 Online Food Ordering System
 
-
-<h2 align="center">📊 GitHub Stats</h2>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Vansh-kumar10&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Vansh-kumar10&theme=tokyonight&hide_border=true" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vansh-kumar10&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-</p>
 <p align="center">
   <b>✨ Keep Learning | Keep Building | Keep Growing ✨</b>
 </p>
