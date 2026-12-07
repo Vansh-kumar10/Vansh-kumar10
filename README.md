@@ -2,6 +2,11 @@
 <h3 align="center">B.Tech CSE Student | Aspiring Software Engineer 🚀</h3>
 
 <p align="center">
+  <img src="Vansh%20kumar%20gif.gif"
+       alt="Vansh Coding Animation"
+       width="100%" />
+</p>
+<p align="center">
   <img src="https://img.shields.io/badge/Programming-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS%20%7C%20JavaScript-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/DSA-Learning-orange?style=for-the-badge" />
